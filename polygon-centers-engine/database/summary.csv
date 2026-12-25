@@ -1,0 +1,7 @@
+shape,n_sides,exponent_N,generated,unique_count
+triangle,3,2,15625,1870
+polygon,4,2,15625,15625
+polygon,5,2,15625,15625
+polygon,6,2,15625,15625
+polygon,7,2,15625,15625
+polygon,8,2,15625,15625
